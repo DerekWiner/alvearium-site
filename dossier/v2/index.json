@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "releaseId": "alvearium.icm.dossier",
   "version": "2.0.0-rc.1",
-  "status": "staged-pending-approval",
+  "status": "verified",
   "publication": {
-    "deployedCommit": null,
-    "publishedAt": null,
-    "url": null
+    "deployedCommit": "bdacece56f6bcc8068e2fba150e7181f825a095b",
+    "publishedAt": "2026-12-11T02:04:46Z",
+    "url": "https://derekwiner.github.io/alvearium-site/dossier/"
   },
   "verification": {
-    "checkedAt": null,
-    "checkedPackCount": null,
-    "deployedCommit": null,
-    "evidenceUrl": null
+    "checkedAt": "2026-12-11T02:05:01.217Z",
+    "checkedPackCount": 9,
+    "deployedCommit": "bdacece56f6bcc8068e2fba150e7181f825a095b",
+    "evidenceUrl": "https://github.com/DerekWiner/alvearium-site/actions/runs/48695185380"
   },
   "evidenceAsOf": "2026-12-11",
   "landing": "../",
