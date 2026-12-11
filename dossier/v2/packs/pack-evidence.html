@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Implementation evidence · Alvearium</title><meta name="description" content="Commit-pinned source, CI results and live context observations."><link rel="stylesheet" href="../../site.css"></head>
+<body><a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../../"><span aria-hidden="true">🐝</span> Alvearium dossier</a><nav aria-label="Pack navigation"><a href="../index.json">Context index</a><a href="https://useicm.com/icm/icm_derekwiner">ICM profile</a></nav></div></header>
+<main id="main" class="wrap doc"><div class="meta"><span class="status">Scoped verification</span><a href="pack-evidence.md">Read or download Markdown</a></div><article class="prose">
+<h1 id="selected-public-implementation-evidence">Selected public implementation evidence</h1>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Maturity</th>
+<th>Public evidence</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Commons context adapter and publication reconciliation</td>
+<td>CI verified; one live publication observed</td>
+<td><a href="https://github.com/DerekWiner/alvearium-commons/actions/runs/48663475646">Main CI</a> · <a href="https://github.com/DerekWiner/alvearium-commons/blob/c368b01309e37e43cee784fa3610e67ef7ff2108/docs/icm-integration.md">Runbook and observed digests</a></td>
+<td>Live read-back had one final-newline difference. Transport acknowledgement remained indeterminate.</td>
+</tr>
+<tr>
+<td>REA Core contract and validator</td>
+<td>CI verified</td>
+<td><a href="https://github.com/DerekWiner/rea-core/tree/03ebef70fe8f84a98d04a8c7d9b146f38c794bd1">Pinned source</a> · <a href="https://github.com/DerekWiner/rea-core/actions/runs/40799558544">CI</a></td>
+<td>Schema validation addresses structure.</td>
+</tr>
+<tr>
+<td>REA Orchestrator registered local workers and normalizer</td>
+<td>CI-verified prototype</td>
+<td><a href="https://github.com/DerekWiner/rea-orchestrator/tree/1629ea583c933c282504a671c7504687702b08f2">Pinned source</a> · <a href="https://github.com/DerekWiner/rea-orchestrator/actions/runs/40806535978">CI</a></td>
+<td>Distributed scheduling and live upstream MCP are outside verified scope.</td>
+</tr>
+<tr>
+<td>Spawn and gateway manifests</td>
+<td>Source and fixture evidence</td>
+<td><a href="https://github.com/DerekWiner/alvearium/tree/356f2cce4e0ea6c4993f2107db45f6a3516744c6/code/spawn">Spawn</a> · <a href="https://github.com/DerekWiner/alvearium-genesis/tree/ca1466f18323546cd4fad6c674b01d48f82e23f7">Genesis</a></td>
+<td>Local prototypes. Production isolation and deployment have not been verified.</td>
+</tr>
+<tr>
+<td>Alvearium documentation</td>
+<td>Public deployment</td>
+<td><a href="https://derekwiner.github.io/alvearium-site/">Alvearium Site</a></td>
+<td>A static site is publication evidence only.</td>
+</tr>
+</tbody>
+</table></div>
+
+</article></main>
+<footer class="foot"><div class="wrap"><a href="../../#packs">All context packs</a> · <a href="https://x.com/DerekWiner">Contact Derek Winer</a></div></footer></body></html>
