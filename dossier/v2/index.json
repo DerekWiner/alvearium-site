@@ -3,6 +3,17 @@
   "releaseId": "alvearium.icm.dossier",
   "version": "2.0.0-rc.1",
   "status": "staged-pending-approval",
+  "publication": {
+    "deployedCommit": null,
+    "publishedAt": null,
+    "url": null
+  },
+  "verification": {
+    "checkedAt": null,
+    "checkedPackCount": null,
+    "deployedCommit": null,
+    "evidenceUrl": null
+  },
   "evidenceAsOf": "2026-12-11",
   "landing": "../",
   "agentGuide": "../llms.txt",
