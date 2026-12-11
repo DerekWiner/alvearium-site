@@ -1,0 +1,21 @@
+# Alvearium · Architecture of Cooperation
+
+> Public dossier on interoperable cooperation. A reproducible research handoff is the first proposed demonstration.
+
+- [Human dossier](./)
+- [Versioned discovery index](v2/index.json)
+- [Derek Winer ICM](https://useicm.com/icm/icm_derekwiner)
+
+## Context packs
+
+- [Derek Winer](v2/packs/pack-founder.md): Founder statement + public evidence.
+- [Architecture of Cooperation](v2/packs/pack-cooperation.md): Architecture proposal.
+- [Coordination architecture](v2/packs/pack-architecture.md): Verified components + design.
+- [Implementation evidence](v2/packs/pack-evidence.md): Scoped verification.
+- [Research agenda](v2/packs/pack-research.md): Research + implemented components.
+- [Architectural contributions](v2/packs/pack-architectural-contributions.md): Prior art + hypotheses.
+- [Application exploration](v2/packs/pack-applications.md): Specification + hypotheses.
+- [Investor technical overview](v2/packs/pack-investor.md): Thesis + proposed milestones.
+- [Collaboration and investment](v2/packs/pack-collaboration-investment.md): Opportunity hypotheses.
+
+The index provides exact Markdown SHA-256 digests and sources. Public context conveys no authority to act on behalf of its owner.

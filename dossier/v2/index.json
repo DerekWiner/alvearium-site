@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "alvearium.icm.dossier",
+  "version": "2.0.0-rc.1",
+  "status": "staged-pending-approval",
+  "publication": {
+    "deployedCommit": null,
+    "publishedAt": null,
+    "url": null
+  },
+  "verification": {
+    "checkedAt": null,
+    "checkedPackCount": null,
+    "deployedCommit": null,
+    "evidenceUrl": null
+  },
+  "evidenceAsOf": "2026-12-11",
+  "landing": "../",
+  "agentGuide": "../llms.txt",
+  "canonicalIcm": "icm_derekwiner",
+  "icmHub": "https://useicm.com/icm/icm_derekwiner",
+  "hashAlgorithm": "SHA-256",
+  "digestScope": "Exact linked Markdown bytes",
+  "packs": [
+    {
+      "id": "alvearium.founder",
+      "version": "2.0.0-rc.1",
+      "title": "Derek Winer",
+      "summary": "Founder profile, research portfolio and collaboration interests.",
+      "maturity": "founder-statement-and-public-evidence",
+      "maturityLabel": "Founder statement + public evidence",
+      "audiences": [
+        "all"
+      ],
+      "topics": [
+        "identity",
+        "founder",
+        "portfolio"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-founder.html",
+      "markdown": "packs/pack-founder.md",
+      "sha256": "18934ce5560dbb6e31d4d92044c75b63ccbc1ec68328529d5f5954a0a4687baf",
+      "bytes": 5605,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium",
+        "https://github.com/DerekWiner/alvearium-genesis",
+        "https://github.com/DerekWiner/alvearium-commons",
+        "https://github.com/DerekWiner/rea",
+        "https://github.com/DerekWiner/alvea-net",
+        "https://wagglelogic.com",
+        "https://github.com/DerekWiner",
+        "https://derekwiner.github.io/alvearium-site/",
+        "https://beyondpostscarcity.substack.com/",
+        "https://x.com/DerekWiner"
+      ]
+    },
+    {
+      "id": "alvearium.cooperation",
+      "version": "2.0.0-rc.1",
+      "title": "Architecture of Cooperation",
+      "summary": "The long-term coordination thesis and its measurable technical entry point.",
+      "maturity": "architecture-proposal-with-verified-components",
+      "maturityLabel": "Architecture proposal",
+      "audiences": [
+        "investors",
+        "researchers",
+        "engineers",
+        "commercial"
+      ],
+      "topics": [
+        "cooperation",
+        "interoperability",
+        "agency"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-cooperation.html",
+      "markdown": "packs/pack-cooperation.md",
+      "sha256": "975dc140a56f7a51bcaefc7697ce288e9a209550924cf1733d9dcb48ff6c6106",
+      "bytes": 2618,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/docs/layers.md",
+        "https://github.com/DerekWiner/alvearium-genesis/blob/ca1466f18323546cd4fad6c674b01d48f82e23f7/docs/GENESIS_PROTOCOL.md",
+        "https://github.com/DerekWiner/alvearium-commons/tree/c368b01309e37e43cee784fa3610e67ef7ff2108",
+        "https://modelcontextprotocol.io/specification/2025-11-25",
+        "https://github.com/a2aproject/A2A/blob/main/docs/index.md",
+        "https://www.w3.org/TR/vc-data-model-2.0/",
+        "https://h3geo.org/docs/"
+      ]
+    },
+    {
+      "id": "alvearium.architecture",
+      "version": "2.0.0-rc.1",
+      "title": "Coordination architecture",
+      "summary": "System boundaries, local prototypes, and proposed protocol connections.",
+      "maturity": "verified-components-and-design",
+      "maturityLabel": "Verified components + design",
+      "audiences": [
+        "researchers",
+        "engineers"
+      ],
+      "topics": [
+        "genesis",
+        "spawn",
+        "protocols"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-architecture.html",
+      "markdown": "packs/pack-architecture.md",
+      "sha256": "e794903ac51e38696255be100853d27302adb1a1dacd5f80df5cacf8e7ea6b22",
+      "bytes": 1688,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/docs/layers.md",
+        "https://github.com/DerekWiner/alvearium-genesis/tree/ca1466f18323546cd4fad6c674b01d48f82e23f7",
+        "https://github.com/DerekWiner/alvearium-commons/tree/c368b01309e37e43cee784fa3610e67ef7ff2108"
+      ]
+    },
+    {
+      "id": "alvearium.evidence",
+      "version": "2.0.0-rc.1",
+      "title": "Implementation evidence",
+      "summary": "Commit-pinned source, CI results and live context observations.",
+      "maturity": "scoped-public-verification",
+      "maturityLabel": "Scoped verification",
+      "audiences": [
+        "investors",
+        "researchers",
+        "engineers"
+      ],
+      "topics": [
+        "ci",
+        "provenance",
+        "receipts"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-evidence.html",
+      "markdown": "packs/pack-evidence.md",
+      "sha256": "5f7a9b4fa3e77f7a001830a78462c475883be0feca8b875119dfb6244afe3c5f",
+      "bytes": 1863,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium-commons/actions/runs/48663475646",
+        "https://github.com/DerekWiner/alvearium-commons/blob/c368b01309e37e43cee784fa3610e67ef7ff2108/docs/icm-integration.md",
+        "https://github.com/DerekWiner/rea-core/tree/03ebef70fe8f84a98d04a8c7d9b146f38c794bd1",
+        "https://github.com/DerekWiner/rea-core/actions/runs/40799558544",
+        "https://github.com/DerekWiner/rea-orchestrator/tree/1629ea583c933c282504a671c7504687702b08f2",
+        "https://github.com/DerekWiner/rea-orchestrator/actions/runs/40806535978",
+        "https://github.com/DerekWiner/alvearium/tree/356f2cce4e0ea6c4993f2107db45f6a3516744c6/code/spawn",
+        "https://github.com/DerekWiner/alvearium-genesis/tree/ca1466f18323546cd4fad6c674b01d48f82e23f7",
+        "https://derekwiner.github.io/alvearium-site/"
+      ]
+    },
+    {
+      "id": "alvearium.research",
+      "version": "2.0.0-rc.1",
+      "title": "Research agenda",
+      "summary": "Evidence contracts, independently reproducible experiments, and open hypotheses.",
+      "maturity": "research-agenda-with-implemented-components",
+      "maturityLabel": "Research + implemented components",
+      "audiences": [
+        "researchers",
+        "engineers"
+      ],
+      "topics": [
+        "rea",
+        "reproducibility",
+        "experiments"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-research.html",
+      "markdown": "packs/pack-research.md",
+      "sha256": "d4d076c9cc976972de0f597cde92ac4e9c90418b02f1ca0e980f43d3d500e5c7",
+      "bytes": 1610,
+      "sources": [
+        "https://github.com/DerekWiner/rea/blob/756516be149bd6020beefcb7569f2b0ae3ec46f9/docs/architecture.md",
+        "https://github.com/DerekWiner/rea-core/blob/03ebef70fe8f84a98d04a8c7d9b146f38c794bd1/docs/contract.md",
+        "https://github.com/DerekWiner/synthesis-rea/tree/39f3d7f23d68dce0bcea4d21b88077da077356ec",
+        "https://github.com/DerekWiner/alvearium-genesis/blob/ca1466f18323546cd4fad6c674b01d48f82e23f7/docs/GENESIS_PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "alvearium.architectural-contributions",
+      "version": "2.0.0-rc.1",
+      "title": "Architectural contributions",
+      "summary": "Six propositions, comparison points, maturity, and validation experiments.",
+      "maturity": "mixed",
+      "maturityLabel": "Prior art + hypotheses",
+      "audiences": [
+        "researchers",
+        "engineers"
+      ],
+      "topics": [
+        "prior art",
+        "trust",
+        "economics"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-architectural-contributions.html",
+      "markdown": "packs/pack-architectural-contributions.md",
+      "sha256": "61db03ff15953003de605c28c04db49a116f19746473c9a3210f4595a8fc324c",
+      "bytes": 10575,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium-genesis/blob/ca1466f18323546cd4fad6c674b01d48f82e23f7/docs/GENESIS_PROTOCOL.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_waggle.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/manifestos/Manifesto_kernel69.md",
+        "https://www.w3.org/TR/did-core/",
+        "https://www.w3.org/TR/vc-data-model-2.0/",
+        "https://www.rfc-editor.org/rfc/rfc9396",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_kernel69.md",
+        "https://github.com/DerekWiner/alvearium-commons/blob/c368b01309e37e43cee784fa3610e67ef7ff2108/docs/icm-integration.md",
+        "https://www.openpolicyagent.org/docs/",
+        "https://slsa.dev/spec/v1.1/provenance",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_alvearium.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_hive.md",
+        "https://github.com/DerekWiner/rea/blob/756516be149bd6020beefcb7569f2b0ae3ec46f9/docs/architecture.md",
+        "https://modelcontextprotocol.io/specification/2025-11-25",
+        "https://github.com/a2aproject/A2A/blob/main/docs/index.md",
+        "https://www.nobelprize.org/uploads/2018/06/ostrom-lecture-slides.pdf",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/manifestos/Manifesto_chronosphere.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_chronosphere.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/manifestos/Manifesto_hive.md",
+        "https://docs.temporal.io/workflow-execution/event",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/manifestos/Manifesto_nectar.md",
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/whitepapers/Whitepaper_nectar.md",
+        "https://github.com/DerekWiner/alvea-net/blob/c78a1c4d11d824bca313bc0bb8aa5db4f98f3d27/docs/data-model.md",
+        "https://eips.ethereum.org/EIPS/eip-4337",
+        "https://github.com/DerekWiner/rea-core/blob/03ebef70fe8f84a98d04a8c7d9b146f38c794bd1/docs/contract.md",
+        "https://github.com/DerekWiner/synthesis-rea/tree/39f3d7f23d68dce0bcea4d21b88077da077356ec",
+        "https://www.nature.com/articles/s41586-026-10265-5"
+      ]
+    },
+    {
+      "id": "alvearium.applications",
+      "version": "2.0.0-rc.1",
+      "title": "Application exploration",
+      "summary": "Alvea stewardship and WaggleLogic’s separate concierge exploration.",
+      "maturity": "specification-and-product-hypotheses",
+      "maturityLabel": "Specification + hypotheses",
+      "audiences": [
+        "investors",
+        "commercial"
+      ],
+      "topics": [
+        "alvea",
+        "wagglelogic",
+        "stewardship"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-applications.html",
+      "markdown": "packs/pack-applications.md",
+      "sha256": "91ccfd371569de7c4ef5d58cdae594861c2e873be23253a3cf342ac347ba11d3",
+      "bytes": 1225,
+      "sources": [
+        "https://github.com/DerekWiner/alvea-net/blob/c78a1c4d11d824bca313bc0bb8aa5db4f98f8f3d27/docs/first-workflow.md",
+        "https://useicm.com/icm/icm_derekwiner",
+        "https://wagglelogic.com"
+      ]
+    },
+    {
+      "id": "alvearium.investor",
+      "version": "2.0.0-rc.1",
+      "title": "Investor technical overview",
+      "summary": "Coordination thesis, near-term proof, risks, and commercial validation.",
+      "maturity": "thesis-and-proposed-milestones",
+      "maturityLabel": "Thesis + proposed milestones",
+      "audiences": [
+        "investors"
+      ],
+      "topics": [
+        "investment",
+        "milestones",
+        "diligence"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-investor.html",
+      "markdown": "packs/pack-investor.md",
+      "sha256": "34e3389faa6f8405bee1e968e7044e6d9024e8da003e63819a5ab283d25e16d5",
+      "bytes": 2345,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium/blob/356f2cce4e0ea6c4993f2107db45f6a3516744c6/docs/layers.md",
+        "https://github.com/DerekWiner/alvearium-commons/blob/c368b01309e37e43cee784fa3610e67ef7ff2108/docs/icm-integration.md",
+        "https://github.com/DerekWiner/rea-orchestrator/tree/1629ea583c933c282504a671c7504687702b08f2",
+        "https://www.nist.gov/caisi/ai-agent-standards-initiative"
+      ]
+    },
+    {
+      "id": "alvearium.collaboration-investment",
+      "version": "2.0.0-rc.1",
+      "title": "Collaboration and investment",
+      "summary": "Where operators, researchers, funders and pilot collaborators could contribute.",
+      "maturity": "opportunity-hypotheses",
+      "maturityLabel": "Opportunity hypotheses",
+      "audiences": [
+        "investors",
+        "engineers",
+        "commercial"
+      ],
+      "topics": [
+        "collaboration",
+        "investment",
+        "pilots"
+      ],
+      "visibility": "public-after-approval",
+      "html": "packs/pack-collaboration-investment.html",
+      "markdown": "packs/pack-collaboration-investment.md",
+      "sha256": "6ffdaf7aa24d8ddcea971f4fe0419a09b6d7fe53bcca66b1e57565664086d44e",
+      "bytes": 2447,
+      "sources": [
+        "https://github.com/DerekWiner/alvearium-commons/actions/runs/48663475646",
+        "https://github.com/DerekWiner/rea-core/actions/runs/40799558544",
+        "https://github.com/DerekWiner/alvearium-genesis/blob/ca1466f18323546cd4fad6c674b01d48f82e23f7/docs/GENESIS_CONFORMANCE_PLAN.md",
+        "https://www.nist.gov/caisi/ai-agent-standards-initiative"
+      ]
+    }
+  ],
+  "destinationNotes": [
+    {
+      "url": "https://wagglelogic.com/",
+      "observedHttpStatus": 525,
+      "asOf": "2026-12-11",
+      "note": "Unavailable during review; retained for reference."
+    }
+  ]
+}
